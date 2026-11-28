@@ -1,0 +1,77 @@
+{
+  "criado_utc": "2026-11-17T03:36:46.104327+00:00",
+  "observacoes": [
+    "Relatório técnico ampliado com Anexo F de ensaios em protótipo didático; não representa homologação do sistema real.",
+    "A instituição proíbe solução avaliativa produzida por IA, exigindo declaração de uso."
+  ],
+  "arquivos": {
+    "UNINTER_Qualidade_Pedidos_Revisado.pdf": {
+      "bytes": 843307,
+      "sha256": "7d3cad19ea595f4733edde9991edc62619bd315346034e4764a203776a8d5822"
+    },
+    "UNINTER_Qualidade_Pedidos_Revisado.docx": {
+      "bytes": 203120,
+      "sha256": "76f3ba64b5ce9b5f7299654e7687a4c42146e097d502501d5ad37a3ca0aa8edf"
+    },
+    "UNINTER_Ensaios_Laboratorio.pdf": {
+      "bytes": 183060,
+      "sha256": "272656d761181555864ce06248dc2c2544b1a871695467856a13c188b96ad10a"
+    },
+    "uninter_qa_demo_src/README.md": {
+      "bytes": 2761,
+      "sha256": "7390de65ec2c0ea90f549884a2a6db094b571c42d803eab5a9b85c497b46fc61"
+    },
+    "uninter_qa_demo_src/app/__init__.py": {
+      "bytes": 64,
+      "sha256": "cc74bbb362abb1877ca28259042b64ad869f152415884648bedde7abeb110b79"
+    },
+    "uninter_qa_demo_src/app/server.py": {
+      "bytes": 2991,
+      "sha256": "38d7a80cd5f8aebf9653651a1b321d42bec4ffd550844729258b9c447fcd51a1"
+    },
+    "uninter_qa_demo_src/app/service.py": {
+      "bytes": 8046,
+      "sha256": "902b6f355545b60d1277762490f87d9ecfb185219800ae94268b4fd95548b82b"
+    },
+    "uninter_qa_demo_src/bench_local.py": {
+      "bytes": 1997,
+      "sha256": "4b7a9a7fb2784891a0ec05ba046548b9634498041e08918034ec640eb4efaa06"
+    },
+    "uninter_qa_demo_src/evidencias/benchmark_local.json": {
+      "bytes": 656,
+      "sha256": "e66188c10b1c63930fdd900feeba85690e262e633802849660ef6b0d6d5501a0"
+    },
+    "uninter_qa_demo_src/evidencias/cobertura.json": {
+      "bytes": 14628,
+      "sha256": "4306d8f828d84cb3133408344cc0222147ae136d167792c6abdf9e05356d082d"
+    },
+    "uninter_qa_demo_src/evidencias/cobertura.txt": {
+      "bytes": 332,
+      "sha256": "f995530cde8a84d81bf4e31cd227e5644433b441f11dd7fee540060c52d9e482"
+    },
+    "uninter_qa_demo_src/evidencias/cobertura.xml": {
+      "bytes": 6618,
+      "sha256": "78ca377386118b4a2e997d574b08a8e717f12f97a1f21c72e265787016c32ba6"
+    },
+    "uninter_qa_demo_src/evidencias/pytest_junit.xml": {
+      "bytes": 4060,
+      "sha256": "8ab083beb6760914c17683c47133e260f8723c6a01edcd48341b46ab8a2e15c8"
+    },
+    "uninter_qa_demo_src/evidencias/pytest_resumo.txt": {
+      "bytes": 99,
+      "sha256": "648b49919f7c02442f26f87f270a03473ba148fc39e953aaea626a5b8aae828f"
+    },
+    "uninter_qa_demo_src/evidencias/testes_com_cobertura.log": {
+      "bytes": 3407,
+      "sha256": "09879b1e9575e309f531052ce7e924605710a2d11d425e8469e31bff57e75388"
+    },
+    "uninter_qa_demo_src/evidencias/testes_unittest.log": {
+      "bytes": 3407,
+      "sha256": "5355f4608cad570b6346ec09516d5a185973c169c0a26aaefa546190f846ef32"
+    },
+    "uninter_qa_demo_src/tests/test_service.py": {
+      "bytes": 6875,
+      "sha256": "94da3c6d8f18b9f9c586d8625adcc0ac884a423eb3ea0a5b1e900cbc5f44fa6b"
+    }
+  }
+}
