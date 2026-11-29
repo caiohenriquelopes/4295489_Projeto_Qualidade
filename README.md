@@ -28,7 +28,7 @@ python -m coverage report -m
 - ['evidencias/verificacao_final_unittest_2026-11-22.log'](https://github.com/caiohenriquelopes/4295489_Projeto_Qualidade/blob/main/testes_com_cobertura.log): registro de execução local, 37 testes aprovados em 22/11/2026.
 - [`verificacao_final_cobertura_2026-11-22.txt`]([evidencias/verificacao_final_cobertura_2026-11-22.txt](https://github.com/caiohenriquelopes/4295489_Projeto_Qualidade/blob/main/verificacao_final_cobertura_2026-11-22.txt)): cobertura local de linhas de 92%.
 - [`evidencias/verificacao_final_benchmark_2026-11-22.json`](verificacao_final_benchmark_2026-11-22.json): medições locais de requisições `GET`.
-- [`.github/workflows/testes.yml`]([.github/workflows/testes.yml](https://github.com/caiohenriquelopes/4295489_Projeto_Qualidade/blob/main/testes.yml)): fluxo que executa a suíte de testes no GitHub Actions após cada envio de código.
+- [`.github/workflows/testes.yml'](https://github.com/caiohenriquelopes/4295489_Projeto_Qualidade/blob/main/testes.yml): fluxo que executa a suíte de testes no GitHub Actions após cada envio de código.
 
 No repositório público, abra a guia **Actions** e escolha a execução mais recente de **Testes automatizados - Python** para consultar o resultado independente no ambiente do GitHub. A execução pode levar algum tempo após a publicação.
 
